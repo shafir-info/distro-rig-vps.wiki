@@ -1,5 +1,8 @@
 # Driving it from an agent
 
+> *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+
 The [AGENT-GUIDE](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/AGENT-GUIDE.md) is
 the complete, drift-tested verb reference and is kept code-true by a test. Read that for *what* the
 commands are. This page is about *how to point an agent at them* and what tends to go wrong.

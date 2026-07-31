@@ -1,5 +1,8 @@
 # Evaluating the rig
 
+> *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+
 For deciding whether this is worth adopting, without risking a machine you care about.
 
 Installation is a **privileged, host-modifying, one-time step**. It creates a service account and a

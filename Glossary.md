@@ -1,5 +1,8 @@
 # Glossary
 
+> *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+
 Terms that appear throughout the documentation and are not obvious from context.
 [CONCEPT.md](https://github.com/shafir-info/distro-rig-vps/blob/master/CONCEPT.md) is authoritative
 for all of them.

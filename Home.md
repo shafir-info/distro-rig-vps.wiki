@@ -1,5 +1,8 @@
 # distro-rig-vps wiki
 
+> *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+
 Practical, task-shaped notes for people **evaluating or running** the rig.
 
 This wiki is deliberately not documentation. It is a separate git repository with its own

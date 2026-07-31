@@ -1,5 +1,8 @@
 # Host notes
 
+> *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+
 Per-distribution notes from running the rig on real hosts. **This is the page most worth adding
 to** — it is exactly the kind of content that would go stale in the repository but stays useful
 here, as long as each entry is dated and says what it was tested on.
