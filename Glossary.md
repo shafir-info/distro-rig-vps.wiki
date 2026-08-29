@@ -1,7 +1,7 @@
 # Glossary
 
 > *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
-> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac); the agent domain pack it mentions is on `master` since 7e9d1d8.*
 
 Terms that appear throughout the documentation and are not obvious from context.
 [CONCEPT.md](https://github.com/shafir-info/distro-rig-vps/blob/master/CONCEPT.md) is authoritative
@@ -51,6 +51,11 @@ do not co-tenant mutually distrusting agents in it.
 
 **drvpsvc** — the operator-created service-plane group. Adds quota-gated service-class VMs and the
 ability to *request* a splice. Not created by the installer.
+
+**domain pack** — [`share/agent-context/drvps/DOMAIN.md`](https://github.com/shafir-info/distro-rig-vps/blob/master/share/agent-context/drvps/DOMAIN.md):
+the compact orientation a persistent-memory agent loads on "use drvps". It defers to the AGENT-GUIDE
+and to `rigctl`; a drift test keeps its verbs real. The Claude Code skill (`drvps-skill-install`) is
+its adapter.
 
 ## Verification states
 

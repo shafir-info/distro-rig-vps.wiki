@@ -15,3 +15,4 @@ Authoritative docs
 - [CONCEPT.md](https://github.com/shafir-info/distro-rig-vps/blob/master/CONCEPT.md)
 - [USAGE.md](https://github.com/shafir-info/distro-rig-vps/blob/master/USAGE.md)
 - [AGENT-GUIDE](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/AGENT-GUIDE.md)
+- [Agent domain pack](https://github.com/shafir-info/distro-rig-vps/blob/master/share/agent-context/drvps/DOMAIN.md)

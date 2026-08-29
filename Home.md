@@ -1,7 +1,7 @@
 # distro-rig-vps wiki
 
 > *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
-> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac); the agent domain pack it mentions is on `master` since 7e9d1d8.*
 
 Practical, task-shaped notes for people **evaluating or running** the rig.
 
@@ -23,6 +23,7 @@ file **at that ref**.
 | How is it designed, and what is the security model? | [CONCEPT.md](https://github.com/shafir-info/distro-rig-vps/blob/master/CONCEPT.md) |
 | How do I install and operate it? | [USAGE.md](https://github.com/shafir-info/distro-rig-vps/blob/master/USAGE.md) · [INSTALL-RUNBOOK](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/INSTALL-RUNBOOK.md) |
 | What can an agent actually run? | [AGENT-GUIDE](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/AGENT-GUIDE.md) |
+| How do I point an agent at it once and then just say "use drvps"? | [domain pack](https://github.com/shafir-info/distro-rig-vps/blob/master/share/agent-context/drvps/DOMAIN.md) |
 | Which gates ran for a release? | [RELEASE-EVIDENCE](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/RELEASE-EVIDENCE.md) |
 
 ## Start here

@@ -1,7 +1,7 @@
 # Driving it from an agent
 
 > *Orientation guide, not a specification. Authoritative: repository source (behaviour), `STATUS.md` (verification), `CONCEPT.md` (security model), `USAGE.md` and the runbooks (procedures).*
-> *Last reviewed against `v0.3.0-beta.2` (d5237ac).*
+> *Last reviewed against `v0.3.0-beta.2` (d5237ac); the agent domain pack it mentions is on `master` since 7e9d1d8.*
 
 The [AGENT-GUIDE](https://github.com/shafir-info/distro-rig-vps/blob/master/docs/AGENT-GUIDE.md) is
 the complete, drift-tested verb reference and is kept code-true by a test. Read that for *what* the
@@ -13,9 +13,17 @@ The agent is an ordinary unprivileged host account in `drvpsctl`. It needs no su
 and no libvirt group. After `usermod -aG drvpsctl <account>` it must **log in again** — this is the
 most common first-run failure.
 
-For Claude Code specifically there is a skills pack: `drvps-skill-install` writes only the agent's
-own `~/.claude`, needs no sudo, and is idempotent, so a future session discovers the verbs without
-re-reading the guide.
+Any agent with a persistent memory or instruction file (`CLAUDE.md`, `AGENTS.md`, another tool's
+notes) can be pointed at the repository's domain pack,
+[share/agent-context/drvps/DOMAIN.md](https://github.com/shafir-info/distro-rig-vps/blob/master/share/agent-context/drvps/DOMAIN.md) — a compact,
+drift-tested orientation: the mental model, the four-command start, the envelope, and what bites.
+After that, "use drvps" in a task is enough.
+[MEMORY.example.md](https://github.com/shafir-info/distro-rig-vps/blob/master/share/agent-context/drvps/MEMORY.example.md) beside it is the entry to
+copy; the rig never edits a memory file for you.
+
+For Claude Code specifically there is a skills pack, the adapter for the same domain:
+`drvps-skill-install` writes only the agent's own `~/.claude`, needs no sudo, and is idempotent, so
+a future session discovers the verbs without re-reading the guide.
 
 ## The shape of the loop
 
